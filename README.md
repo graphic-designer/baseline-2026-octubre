@@ -2,8 +2,6 @@
 
 Este repositorio contiene un componente BASE de entrada de datos (Input) para formularios de autenticación desarrollado con las últimas especificaciones de **CSS moderno (Baseline 2026)**. El objetivo principal es demostrar interacciones dinámicas y accesibles sin depender de JavaScript.
 
-# Autenticación con CSS Baseline 2026 — BASE GENERAL
-
 Componente de entrada de datos (`<input>`) para formularios de autenticación desarrollado con las últimas especificaciones de CSS moderno (**Baseline 2026**) y auditado bajo criterios **WCAG 2.2 AA/AAA** y el **Árbol de Accesibilidad (AOM)**.
 
 Premisa de arquitectura: **cero JavaScript, cero `<div>`, cero `px` y cero `!important`.**
